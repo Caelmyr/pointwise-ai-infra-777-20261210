@@ -1,5 +1,7 @@
 from dataclasses import dataclass
 
+from axisreceipt.alignment.estimates import wrap_signed
+
 
 @dataclass(frozen=True)
 class Pair:
@@ -14,6 +16,10 @@ class Pair:
     def offset(self):
         return self.observed - self.predicted
 
+    @property
+    def signed_offset(self):
+        return wrap_signed(self.offset)
+
     def document(self):
         return {
             "item": self.item,
@@ -23,6 +29,7 @@ class Pair:
             "prediction_revision": self.predicted_revision,
             "reference_revision": self.reference_revision,
             "display_offset": self.offset,
+            "signed_offset": self.signed_offset,
         }
 
 

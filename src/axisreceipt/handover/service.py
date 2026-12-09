@@ -12,17 +12,30 @@ def freeze(schedule, panels, alignment):
     cells = []
     for cell in schedule.plan.cells:
         data = panels.cell(cell)
-        mode = alignment.state(cell)
-        rows = work(schedule, data, mode, alignment.trim(cell))
+        rows = work(schedule, data, alignment)
         cells.append(
             {
                 "cell": cell,
-                "mode": mode,
+                "mode": alignment.state(cell),
+                "head_states": [
+                    {
+                        "head": result.head,
+                        "status": result.status,
+                        "references": result.references,
+                        "trim": result.trim,
+                        "allowed_interval": result.allowed.document()
+                        if result.allowed is not None
+                        else None,
+                    }
+                    for result in alignment.head_results(cell)
+                ],
                 "tickets": rows,
                 "summary": summary(rows),
                 "desk_load": counts_by_desk(rows),
                 "queue_span": window(rows),
-                "followup": needs_check(data, schedule.plan.minimum_references),
+                "followup": needs_check(
+                    data, alignment, schedule.plan.minimum_references
+                ),
             }
         )
     return {"cells": cells}

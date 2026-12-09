@@ -47,10 +47,3 @@ class Panels:
 
 def samples(panels):
     return tuple(sample for head in panels for sample in head.pairs)
-
-
-def backlog(panels):
-    return sorted(
-        (module for head in panels for module in head.live),
-        key=lambda x: (x.received, x.item),
-    )

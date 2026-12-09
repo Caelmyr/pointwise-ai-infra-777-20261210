@@ -1,7 +1,6 @@
 from collections import Counter
 
 from axisreceipt.handover.contracts import Ticket
-from axisreceipt.panels.service import backlog
 from axisreceipt.predictions.contracts import TURN
 
 
@@ -24,25 +23,38 @@ def route(schedule, module, reason, trim, position):
     ).document()
 
 
-def work(schedule, panels, mode, trim):
-    return [
-        route(schedule, record, mode, trim, index)
-        for index, record in enumerate(backlog(panels), 1)
-    ]
+def work(schedule, panels, alignment):
+    rows = []
+    for panel in panels:
+        result = alignment.head(panel.cell, panel.head)
+        reason = result.status
+        trim = result.trim
+        position = len(rows)
+        for module in sorted(panel.live, key=lambda row: (row.received, row.item)):
+            position += 1
+            rows.append(route(schedule, module, reason, trim, position))
+    return rows
 
 
-def needs_check(panels, minimum):
-    return [
-        {
-            "head": panel.head,
-            "status": panel.support(minimum),
-            "available": len(panel.pairs),
-            "pending_anchor_ids": list(panel.missing),
-            "live_count": len(panel.live),
-        }
-        for panel in panels
-        if panel.support(minimum) != "supported"
-    ]
+def needs_check(panels, alignment, minimum):
+    rows = []
+    for panel in panels:
+        result = alignment.head(panel.cell, panel.head)
+        if result.status == "ready":
+            continue
+        rows.append(
+            {
+                "head": panel.head,
+                "status": result.status,
+                "support": panel.support(minimum),
+                "available": len(panel.pairs),
+                "required": minimum,
+                "pending_anchor_ids": list(panel.missing),
+                "live_count": len(panel.live),
+                "incompatible_references": list(result.incompatible_items),
+            }
+        )
+    return rows
 
 
 def summary(rows):
