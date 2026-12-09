@@ -1,0 +1,16 @@
+{
+  "name": "followup",
+  "shift": "day",
+  "model": "angle-r1",
+  "cells": [
+    "seam",
+    "cross",
+    "violet",
+    "quiet",
+    "level"
+  ],
+  "cutoff": 90,
+  "minimum_references": 3,
+  "max_trim": 15000,
+  "max_width": 2400
+}

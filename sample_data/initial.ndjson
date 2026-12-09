@@ -1,0 +1,47 @@
+{"cell": "seam", "desk": "seam-desk", "head": "a", "kind": "head", "received": 1, "revision": 1, "shift": "day", "state": "enabled"}
+{"angle": 359000, "cell": "seam", "head": "a", "item": "seam-a-a0", "kind": "module", "model": "angle-r1", "received": 10, "revision": 1, "role": "anchor", "shift": "day", "state": "active"}
+{"angle": 1000, "head_revision": 1, "item": "seam-a-a0", "kind": "reading", "metrologist": "bench-1", "model": "angle-r1", "prediction_revision": 1, "received": 25, "revision": 1, "shift": "day", "state": "verified", "tolerance": 1000}
+{"angle": 358500, "cell": "seam", "head": "a", "item": "seam-a-a1", "kind": "module", "model": "angle-r1", "received": 10, "revision": 1, "role": "anchor", "shift": "day", "state": "active"}
+{"angle": 500, "head_revision": 1, "item": "seam-a-a1", "kind": "reading", "metrologist": "bench-1", "model": "angle-r1", "prediction_revision": 1, "received": 25, "revision": 1, "shift": "day", "state": "verified", "tolerance": 1000}
+{"angle": 40000, "cell": "seam", "head": "a", "item": "seam-a-a2", "kind": "module", "model": "angle-r1", "received": 10, "revision": 1, "role": "anchor", "shift": "day", "state": "active"}
+{"angle": 42000, "head_revision": 1, "item": "seam-a-a2", "kind": "reading", "metrologist": "bench-1", "model": "angle-r1", "prediction_revision": 1, "received": 25, "revision": 1, "shift": "day", "state": "verified", "tolerance": 1000}
+{"angle": 359500, "cell": "seam", "head": "a", "item": "seam-a-m0", "kind": "module", "model": "angle-r1", "received": 10, "revision": 1, "role": "live", "shift": "day", "state": "active"}
+{"angle": 45000, "cell": "seam", "head": "a", "item": "seam-a-m1", "kind": "module", "model": "angle-r1", "received": 10, "revision": 1, "role": "live", "shift": "day", "state": "active"}
+{"cell": "cross", "desk": "cross-desk", "head": "a", "kind": "head", "received": 1, "revision": 1, "shift": "day", "state": "enabled"}
+{"angle": 1000, "cell": "cross", "head": "a", "item": "cross-a-a0", "kind": "module", "model": "angle-r1", "received": 10, "revision": 1, "role": "anchor", "shift": "day", "state": "active"}
+{"angle": 180000, "head_revision": 1, "item": "cross-a-a0", "kind": "reading", "metrologist": "bench-1", "model": "angle-r1", "prediction_revision": 1, "received": 25, "revision": 1, "shift": "day", "state": "verified", "tolerance": 1200}
+{"angle": 180000, "cell": "cross", "head": "a", "item": "cross-a-a1", "kind": "module", "model": "angle-r1", "received": 10, "revision": 1, "role": "anchor", "shift": "day", "state": "active"}
+{"angle": 1000, "head_revision": 1, "item": "cross-a-a1", "kind": "reading", "metrologist": "bench-1", "model": "angle-r1", "prediction_revision": 1, "received": 25, "revision": 1, "shift": "day", "state": "verified", "tolerance": 1200}
+{"angle": 5000, "cell": "cross", "head": "a", "item": "cross-a-a2", "kind": "module", "model": "angle-r1", "received": 10, "revision": 1, "role": "anchor", "shift": "day", "state": "active"}
+{"angle": 184000, "head_revision": 1, "item": "cross-a-a2", "kind": "reading", "metrologist": "bench-1", "model": "angle-r1", "prediction_revision": 1, "received": 25, "revision": 1, "shift": "day", "state": "verified", "tolerance": 1200}
+{"angle": 186000, "cell": "cross", "head": "a", "item": "cross-a-a3", "kind": "module", "model": "angle-r1", "received": 10, "revision": 1, "role": "anchor", "shift": "day", "state": "active"}
+{"angle": 7000, "head_revision": 1, "item": "cross-a-a3", "kind": "reading", "metrologist": "bench-1", "model": "angle-r1", "prediction_revision": 1, "received": 25, "revision": 1, "shift": "day", "state": "verified", "tolerance": 1200}
+{"angle": 45000, "cell": "cross", "head": "a", "item": "cross-a-m0", "kind": "module", "model": "angle-r1", "received": 10, "revision": 1, "role": "live", "shift": "day", "state": "active"}
+{"angle": 7000, "cell": "cross", "head": "a", "item": "cross-a-m1", "kind": "module", "model": "angle-r1", "received": 10, "revision": 1, "role": "live", "shift": "day", "state": "active"}
+{"cell": "violet", "desk": "violet-desk", "head": "known", "kind": "head", "received": 1, "revision": 1, "shift": "day", "state": "enabled"}
+{"angle": 25000, "cell": "violet", "head": "known", "item": "violet-known-a0", "kind": "module", "model": "angle-r1", "received": 10, "revision": 1, "role": "anchor", "shift": "day", "state": "active"}
+{"angle": 28000, "head_revision": 1, "item": "violet-known-a0", "kind": "reading", "metrologist": "bench-1", "model": "angle-r1", "prediction_revision": 1, "received": 25, "revision": 1, "shift": "day", "state": "verified", "tolerance": 800}
+{"angle": 140000, "cell": "violet", "head": "known", "item": "violet-known-a1", "kind": "module", "model": "angle-r1", "received": 10, "revision": 1, "role": "anchor", "shift": "day", "state": "active"}
+{"angle": 143000, "head_revision": 1, "item": "violet-known-a1", "kind": "reading", "metrologist": "bench-1", "model": "angle-r1", "prediction_revision": 1, "received": 25, "revision": 1, "shift": "day", "state": "verified", "tolerance": 800}
+{"angle": 130000, "cell": "violet", "head": "known", "item": "violet-known-a2", "kind": "module", "model": "angle-r1", "received": 10, "revision": 1, "role": "anchor", "shift": "day", "state": "active"}
+{"angle": 133000, "head_revision": 1, "item": "violet-known-a2", "kind": "reading", "metrologist": "bench-1", "model": "angle-r1", "prediction_revision": 1, "received": 25, "revision": 1, "shift": "day", "state": "verified", "tolerance": 800}
+{"angle": 55000, "cell": "violet", "head": "known", "item": "violet-known-m0", "kind": "module", "model": "angle-r1", "received": 10, "revision": 1, "role": "live", "shift": "day", "state": "active"}
+{"angle": 120000, "cell": "violet", "head": "known", "item": "violet-known-m1", "kind": "module", "model": "angle-r1", "received": 10, "revision": 1, "role": "live", "shift": "day", "state": "active"}
+{"cell": "violet", "desk": "violet-desk", "head": "pending", "kind": "head", "received": 1, "revision": 1, "shift": "day", "state": "enabled"}
+{"angle": 10000, "cell": "violet", "head": "pending", "item": "violet-pending-a0", "kind": "module", "model": "angle-r1", "received": 10, "revision": 1, "role": "anchor", "shift": "day", "state": "active"}
+{"angle": 13000, "head_revision": 1, "item": "violet-pending-a0", "kind": "reading", "metrologist": "bench-1", "model": "angle-r1", "prediction_revision": 1, "received": 25, "revision": 1, "shift": "day", "state": "verified", "tolerance": 800}
+{"angle": 45000, "cell": "violet", "head": "pending", "item": "violet-pending-a1", "kind": "module", "model": "angle-r1", "received": 10, "revision": 1, "role": "anchor", "shift": "day", "state": "active"}
+{"angle": 48000, "head_revision": 1, "item": "violet-pending-a1", "kind": "reading", "metrologist": "bench-1", "model": "angle-r1", "prediction_revision": 1, "received": 25, "revision": 1, "shift": "day", "state": "verified", "tolerance": 800}
+{"angle": 75000, "cell": "violet", "head": "pending", "item": "violet-pending-waiting", "kind": "module", "model": "angle-r1", "received": 10, "revision": 1, "role": "anchor", "shift": "day", "state": "active"}
+{"angle": 9000, "cell": "violet", "head": "pending", "item": "violet-pending-m0", "kind": "module", "model": "angle-r1", "received": 10, "revision": 1, "role": "live", "shift": "day", "state": "active"}
+{"cell": "quiet", "desk": "quiet-desk", "head": "a", "kind": "head", "received": 1, "revision": 1, "shift": "day", "state": "enabled"}
+{"angle": 22000, "cell": "quiet", "head": "a", "item": "quiet-a-waiting", "kind": "module", "model": "angle-r1", "received": 10, "revision": 1, "role": "anchor", "shift": "day", "state": "active"}
+{"angle": 0, "cell": "quiet", "head": "a", "item": "quiet-a-m0", "kind": "module", "model": "angle-r1", "received": 10, "revision": 1, "role": "live", "shift": "day", "state": "active"}
+{"cell": "level", "desk": "level-desk", "head": "a", "kind": "head", "received": 1, "revision": 1, "shift": "day", "state": "enabled"}
+{"angle": 10000, "cell": "level", "head": "a", "item": "level-a-a0", "kind": "module", "model": "angle-r1", "received": 10, "revision": 1, "role": "anchor", "shift": "day", "state": "active"}
+{"angle": 10000, "head_revision": 1, "item": "level-a-a0", "kind": "reading", "metrologist": "bench-1", "model": "angle-r1", "prediction_revision": 1, "received": 25, "revision": 1, "shift": "day", "state": "verified", "tolerance": 500}
+{"angle": 20000, "cell": "level", "head": "a", "item": "level-a-a1", "kind": "module", "model": "angle-r1", "received": 10, "revision": 1, "role": "anchor", "shift": "day", "state": "active"}
+{"angle": 20000, "head_revision": 1, "item": "level-a-a1", "kind": "reading", "metrologist": "bench-1", "model": "angle-r1", "prediction_revision": 1, "received": 25, "revision": 1, "shift": "day", "state": "verified", "tolerance": 500}
+{"angle": 30000, "cell": "level", "head": "a", "item": "level-a-a2", "kind": "module", "model": "angle-r1", "received": 10, "revision": 1, "role": "anchor", "shift": "day", "state": "active"}
+{"angle": 30000, "head_revision": 1, "item": "level-a-a2", "kind": "reading", "metrologist": "bench-1", "model": "angle-r1", "prediction_revision": 1, "received": 25, "revision": 1, "shift": "day", "state": "verified", "tolerance": 500}
+{"angle": 3300, "cell": "level", "head": "a", "item": "level-a-m0", "kind": "module", "model": "angle-r1", "received": 10, "revision": 1, "role": "live", "shift": "day", "state": "active"}

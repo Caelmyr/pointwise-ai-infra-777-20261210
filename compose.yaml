@@ -1,0 +1,9 @@
+services:
+  app:
+    build: .
+    ports:
+      - "127.0.0.1:18454:8080"
+    volumes:
+      - assembly:/data
+volumes:
+  assembly:
